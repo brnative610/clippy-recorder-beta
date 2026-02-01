@@ -1,0 +1,13 @@
+{
+  "name": "clip-recorder",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix apps/ui",
+    "build": "npm run build --prefix apps/ui",
+    "desktop:dev": "npm run dev --prefix apps/desktop",
+    "desktop:pack": "npm run pack --prefix apps/desktop",
+    "setup:ffmpeg": "node scripts/download-ffmpeg.js",
+    "lint": "npm run lint --prefix apps/ui",
+    "format": "npm run format --prefix apps/ui"
+  }
+}

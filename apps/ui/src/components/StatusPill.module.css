@@ -1,0 +1,27 @@
+.pill {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+}
+
+.idle {
+  background: rgba(120, 127, 137, 0.15);
+  color: var(--text-muted);
+  border-color: rgba(120, 127, 137, 0.25);
+}
+
+.recording {
+  background: rgba(235, 82, 82, 0.18);
+  color: var(--danger);
+  border-color: rgba(235, 82, 82, 0.3);
+}
+
+.saving {
+  background: rgba(244, 181, 67, 0.2);
+  color: var(--warning);
+  border-color: rgba(244, 181, 67, 0.3);
+}
